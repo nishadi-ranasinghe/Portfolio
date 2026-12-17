@@ -1,7 +1,7 @@
 # Nishadi Ranasinghe — Personal Portfolio
 
 A responsive, polished personal portfolio website built with semantic HTML, organised CSS and vanilla JavaScript.
-
+live link - https://nishadi-ranasinghe.github.io/Portfolio/
 ## Project structure
 
 ```text
